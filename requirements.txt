@@ -1,0 +1,22 @@
+# 医嘱-病程记录叙事漂移警报器依赖
+
+# 数据处理
+pandas>=2.0.0
+
+# LLM 支持（支持 OpenAI 或 DeepSeek 兼容 API）
+openai>=1.0.0
+# deepseek-sdk>=1.0.0  # 如使用 DeepSeek API，取消此行注释
+
+# 日期处理
+python-dateutil>=2.8.0
+
+# 可视化
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# 测试
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# 类型检查
+mypy>=1.0.0
